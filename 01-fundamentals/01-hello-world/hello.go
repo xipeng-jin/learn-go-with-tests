@@ -1,4 +1,7 @@
 // 01-fundamentals/01-hello-world/hello.go
+
+// The first chapter in the book uses package `main`
+// so you can both run the program directly and test its functions.
 package main
 
 import "fmt"
